@@ -1,4 +1,4 @@
-[https://http2.mlstatic.com/ui/navigation/5.3.7/mercadopago/logo__large.pnghttps://http2.mlstatic.com/ui/navigation/5.3.7/mercadopago/logo__large.png|Mercado Pago]
+[[https://http2.mlstatic.com/ui/navigation/5.3.7/mercadopago/logo__large.png|Mercado Pago]]
 
 # Mercado Pago plugin for Prestashop 1.7.x
 
